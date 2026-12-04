@@ -1,8 +1,7 @@
 # Helios
 
-Helios is a dark purple and black CS2 launcher and in-game menu project associated with [infinite667](https://github.com/infinite667).
+Helios is a dark purple and black CS2 launcher and in-game menu cheat project
 
-> Vulnerabilities are like ghosts – they exist whether you believe in them or not.
 
 ![Helios launcher preview](docs/launcher-preview.png)
 
