@@ -41,3 +41,16 @@ For an existing test build, use the separate release ZIP. Keep game-specific man
 
 ## Current testing notes
 - Ragebot ( Automatic Aim ) is lagging a lot on when peeking a player on server ( but not with Bots ) - This needs to be investigated
+
+## - UI overhaul
+- Rebuilt the launcher as a compact dark purple, black, and light interface. Removed the nonfunctional sidebar, unused controls, and Control Center sections.
+- Added the recolored logo
+- Reworked session status and placed the game target beside the sole secondary action, Open logs.
+- Expanded the developer showcase with a larger profile photo, your GitHub slogan, and GitHub, Instagram, and Facebook buttons.
+
+##Technical and in-game changes
+- Changed the identified in-game title, lower-left player fallback, watermark, clan-tag text, console prefixes.
+- Changed CFG creation so it no longer marks the new CFG as loaded; the separate Load path remains.
+- Deferred the DLL entry point until after import repair. Repaired the unresolved Direct2D import using the full 64-bit address and ordinal handling, and removed blanket import rewriting.
+- Made forced rage and auto-fire flag seeding opt-in to help isolate the FPS issues when peeking some players in server (multiplayer issue).
+- Changed the LocalAppData runtime and ProgramData CFG bridge paths to Helios, with copy-once migration that preserves old files.
