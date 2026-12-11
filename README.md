@@ -1,5 +1,29 @@
 # Helios
 
+<div align="center">
+
+![Language: C#](https://img.shields.io/badge/Language-C%23-239120?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: Game Modification](https://img.shields.io/badge/Project-Game%20Modification-5B6CFF?style=flat-square)
+
+*A Counter-Strike 2 game-modification project containing a launcher, menu, and supporting tools.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Source status](#source-status)
+- [Build the editable UI](#build-the-editable-ui)
+- [Repository layout](#repository-layout)
+- [Integrated runtime builds](#integrated-runtime-builds)
+- [Current testing notes](#current-testing-notes)
+- [- UI overhaul](#-ui-overhaul)
+- [Maintainer](#maintainer)
+
+---
+
 > A Counter-Strike 2 game-modification project containing a launcher, menu, and supporting tools.
 
 Helios is a dark purple and black CS2 launcher and in-game menu cheat project
@@ -56,3 +80,7 @@ For an existing test build, use the separate release ZIP. Keep game-specific man
 - Deferred the DLL entry point until after import repair. Repaired the unresolved Direct2D import using the full 64-bit address and ordinal handling, and removed blanket import rewriting.
 - Made forced rage and auto-fire flag seeding opt-in to help isolate the FPS issues when peeking some players in server (multiplayer issue).
 - Changed the LocalAppData runtime and ProgramData CFG bridge paths to Helios, with copy-once migration that preserves old files.
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
