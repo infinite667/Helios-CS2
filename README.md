@@ -20,14 +20,15 @@
 - [Integrated runtime builds](#integrated-runtime-builds)
 - [Current testing notes](#current-testing-notes)
 - [- UI overhaul](#-ui-overhaul)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 > A Counter-Strike 2 game-modification project containing a launcher, menu, and supporting tools.
 
 Helios is a dark purple and black CS2 launcher and in-game menu cheat project
-
 
 ![Helios launcher preview](docs/launcher-preview.png)
 
@@ -81,6 +82,8 @@ For an existing test build, use the separate release ZIP. Keep game-specific man
 - Made forced rage and auto-fire flag seeding opt-in to help isolate the FPS issues when peeking some players in server (multiplayer issue).
 - Changed the LocalAppData runtime and ProgramData CFG bridge paths to Helios, with copy-once migration that preserves old files.
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
