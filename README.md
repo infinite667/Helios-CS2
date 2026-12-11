@@ -86,4 +86,8 @@ For an existing test build, use the separate release ZIP. Keep game-specific man
 
 **Murat Mehmeti** — [infinite667](https://github.com/infinite667)
 
-[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GITHUB-INFINITE667-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/infinite667)
+
+</div>
