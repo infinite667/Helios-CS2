@@ -1,4 +1,4 @@
-# Helios
+<h1 align="center">Helios</h1>
 
 <div align="center">
 
