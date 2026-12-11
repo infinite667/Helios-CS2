@@ -1,5 +1,7 @@
 # Helios
 
+> A Counter-Strike 2 game-modification project containing a launcher, menu, and supporting tools.
+
 Helios is a dark purple and black CS2 launcher and in-game menu cheat project
 
 
